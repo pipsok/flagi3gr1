@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">flaga_gr1</string>
+    <string name="app_name">Dave blunts</string>
     <string name="polecenie">Wybierz kolory ktorych nie ma w fladze polski</string>
+    <string name="flaganie">ten kolor nie jest w polskiej fladze</string>
 </resources>

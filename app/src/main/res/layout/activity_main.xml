@@ -18,6 +18,7 @@
         app:srcCompat="@drawable/kanye_west_and_dave_blunts" />
 
     <TextView
+        android:id="@+id/textviewpolecenie"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
@@ -46,7 +47,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="#D086FF"
-            android:onClick="b2"
+            android:onClick="test1"
             />
 
         <Button
@@ -54,7 +55,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="#4A54E4"
-            android:onClick="b3"
+            android:onClick="test1"
              />
     </LinearLayout>
 
@@ -78,7 +79,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="#900B0B"
-            android:onClick="b5"
+            android:onClick="test1"
             />
 
         <Button
@@ -86,7 +87,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:onClick="b6"
+            android:onClick="test1"
             />
     </LinearLayout>
 
